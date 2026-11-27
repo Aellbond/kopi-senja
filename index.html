@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kopi Senja — Kopi Susu Gula Aren 250 ml</title>
+  <link rel="preload" as="font" type="font/ttf" crossorigin href="assets/7_huruf/BricolageGrotesque-Bold.ttf">
+  <link rel="preload" as="font" type="font/ttf" crossorigin href="assets/7_huruf/PlusJakartaSans-Regular.ttf">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__container">
+      <a href="#beranda" class="nav__logo" aria-label="Kopi Senja - Beranda">
+        <img src="assets/1_logo/logo-lengkap_untuk-latar-terang.svg" alt="" class="nav__logo-img" width="140" height="36">
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Buka menu navigasi">
+        <img src="assets/5_ikon/menu.svg" alt="" class="nav__hamburger-icon" width="24" height="24">
+      </button>
+      <ul class="nav__menu" id="navMenu" role="menubar">
+        <li role="none"><a href="#beranda" class="nav__link" role="menuitem">Beranda</a></li>
+        <li role="none"><a href="#produk" class="nav__link" role="menuitem">Produk</a></li>
+        <li role="none"><a href="#pesan" class="nav__link" role="menuitem">Pesan</a></li>
+        <li role="none"><a href="#ulasan" class="nav__link" role="menuitem">Ulasan</a></li>
+        <li role="none"><a href="#pesan" class="nav__link nav__link--cta" role="menuitem">Pesan sekarang</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero / Beranda -->
+  <header class="hero" id="beranda" role="banner">
+    <div class="hero__bg" aria-hidden="true">
+      <img src="assets/3_background/hero-desktop.svg" alt="" class="hero__bg-img hero__bg-img--desktop">
+      <img src="assets/3_background/hero-ponsel.svg" alt="" class="hero__bg-img hero__bg-img--mobile">
+    </div>
+    <div class="hero__container">
+      <div class="hero__content">
+        <p class="hero__tagline">Teman jeda di antara kelas dan kerja.</p>
+        <h1 class="hero__title">Kopi susu gula aren dari kopi lokal, dalam botol 250 ml yang praktis dibawa ke mana saja.</p>
+        <p class="hero__price">Rp15.000 per botol</p>
+        <div class="hero__actions">
+          <a href="#pesan" class="btn btn--primary btn--large" id="heroCta">
+            <img src="assets/6_tombol/pesan-lewat-whatsapp.svg" alt="" class="btn__icon" width="20" height="20">
+            Pesan lewat WhatsApp
+          </a>
+          <a href="#produk" class="btn btn--outline btn--large">Lihat produk</a>
+        </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__bottle-wrap">
+          <img src="assets/2_botol/botol-tanpa-label.svg" alt="Botol Kopi Senja 250 ml" class="hero__bottle-img">
+          <img src="assets/2_botol/label-botol.svg" alt="Label Kopi Senja" class="hero__label-img">
+        </div>
+        <div class="hero__ingredients" aria-label="Bahan utama: kopi lokal, susu, gula aren">
+          <article class="ingredient" data-ingredient="kopi">
+            <img src="assets/4_ilustrasi/biji-kopi.svg" alt="" class="ingredient__icon" width="48" height="48">
+            <span class="ingredient__name">Kopi lokal</span>
+            <span class="ingredient__desc">Memberi rasa dan aroma kopinya</span>
+          </article>
+          <article class="ingredient" data-ingredient="susu">
+            <img src="assets/4_ilustrasi/bahan-susu.svg" alt="" class="ingredient__icon" width="48" height="48">
+            <span class="ingredient__name">Susu</span>
+            <span class="ingredient__desc">Membuatnya lembut diminum</span>
+          </article>
+          <article class="ingredient" data-ingredient="gula-aren">
+            <img src="assets/4_ilustrasi/bahan-gula-aren.svg" alt="" class="ingredient__icon" width="48" height="48">
+            <span class="ingredient__name">Gula aren</span>
+            <span class="ingredient__desc">Sumber rasa manisnya</span>
+          </article>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- How to Order -->
+  <section class="how-to" aria-labelledby="howToTitle">
+    <div class="container">
+      <h2 id="howToTitle" class="section__title">Cara memesan</h2>
+      <div class="how-to__steps">
+        <article class="step">
+          <div class="step__number">1</div>
+          <h3 class="step__title">Kirim pesanan</h3>
+          <p class="step__desc">Isi jumlah botol dan waktu yang kamu mau, lalu kirim lewat WhatsApp.</p>
+        </article>
+        <article class="step">
+          <div class="step__number">2</div>
+          <h3 class="step__title">Tunggu konfirmasi</h3>
+          <p class="step__desc">Kami cek jadwal produksi dan memastikan pesananmu bisa dibuat.</p>
+        </article>
+        <article class="step">
+          <div class="step__number">3</div>
+          <h3 class="step__title">Ambil atau diantar</h3>
+          <p class="step__desc">Ambil langsung, atau minta diantar untuk lokasi dekat kampus.</p>
+        </article>
+      </div>
+      <div class="how-to__group-order">
+        <h3 class="how-to__group-title">Pesan bareng teman satu kelas</h3>
+        <p class="how-to__group-desc">Untuk acara kampus, komunitas, atau kantor di sekitar area kami, hubungi lebih awal supaya produksinya bisa dijadwalkan.</p>
+        <a href="#pesan" class="btn btn--outline">
+          <img src="assets/6_tombol/tanya-pesanan-kelompok.svg" alt="" class="btn__icon" width="18" height="18">
+          Tanya pesanan kelompok
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Produk -->
+  <section class="product" id="produk" aria-labelledby="productTitle">
+    <div class="product__bg" aria-hidden="true">
+      <img src="assets/3_background/latar-produk.svg" alt="" class="product__bg-img">
+    </div>
+    <div class="container">
+      <div class="product__grid">
+        <div class="product__visual">
+          <div class="product__sun-decor" aria-hidden="true">
+            <img src="assets/3_background/elemen-matahari.svg" alt="" class="product__sun-img">
+          </div>
+          <div class="product__bottle-wrap">
+            <img src="assets/2_botol/botol-tanpa-label.svg" alt="Botol Kopi Senja 250 ml" class="product__bottle-img">
+            <img src="assets/2_botol/label-botol.svg" alt="Label Kopi Senja" class="product__label-img">
+          </div>
+        </div>
+        <div class="product__info">
+          <h2 id="productTitle" class="product__title">Kopi susu gula aren</h2>
+          <p class="product__subtitle">Rp15.000 per botol • 250 ml</p>
+          <p class="product__desc">Perpaduan kopi lokal, susu, dan gula aren dalam kemasan praktis untuk dibawa saat kuliah, bekerja, atau bepergian.</p>
+
+          <div class="product__details">
+            <article class="detail-card">
+              <h3 class="detail-card__title">Komposisi</h3>
+              <ul class="detail-card__list">
+                <li>Kopi</li>
+                <li>Susu</li>
+                <li>Gula aren</li>
+                <li>Air</li>
+              </ul>
+            </article>
+            <article class="detail-card">
+              <h3 class="detail-card__title">Perhatian</h3>
+              <ul class="detail-card__list">
+                <li>Mengandung susu</li>
+              </ul>
+            </article>
+            <article class="detail-card">
+              <h3 class="detail-card__title">Penyimpanan</h3>
+              <ul class="detail-card__list">
+                <li>Simpan di lemari pendingin</li>
+              </ul>
+            </article>
+            <article class="detail-card">
+              <h3 class="detail-card__title">Informasi produk</h3>
+              <ul class="detail-card__list">
+                <li>Tanggal produksi: Tertera pada botol</li>
+                <li>Produsen: Nama dan alamat produsen tertera pada kemasan</li>
+              </ul>
+            </article>
+          </div>
+
+          <a href="#pesan" class="btn btn--primary btn--full-width product__cta">
+            <img src="assets/6_tombol/pesan-produk-ini.svg" alt="" class="btn__icon" width="20" height="20">
+            Pesan produk ini
+          </a>
+        </div>
+      </div>
+
+      <!-- Process Section -->
+      <div class="process" aria-labelledby="processTitle">
+        <h2 id="processTitle" class="section__title">Dari dapur kami</h2>
+        <p class="process__desc">Bahan, alat, dan cara kami menyiapkan setiap botol.</p>
+        <div class="process__grid">
+          <article class="process__card">
+            <div class="process__image" aria-label="Foto biji kopi lokal beserta daerah asalnya">
+              <img src="assets/4_ilustrasi/biji-kopi.svg" alt="Biji kopi lokal" class="process__illustration">
+            </div>
+            <h3 class="process__card-title">Biji kopi lokal</h3>
+            <p class="process__card-desc">Dipilih dari petani lokal dengan kualitas terbaik</p>
+          </article>
+          <article class="process__card">
+            <div class="process__image" aria-label="Foto alat dan botol yang bersih">
+              <img src="assets/4_ilustrasi/alat-dan-botol-bersih.svg" alt="Alat dan botol bersih" class="process__illustration">
+            </div>
+            <h3 class="process__card-title">Alat & botol bersih</h3>
+            <p class="process__card-desc">Disterilisasi sebelum setiap proses produksi</p>
+          </article>
+          <article class="process__card">
+            <div class="process__image" aria-label="Foto atau video proses pembuatan">
+              <img src="assets/4_ilustrasi/proses-pembuatan.svg" alt="Proses pembuatan" class="process__illustration">
+            </div>
+            <h3 class="process__card-title">Proses pembuatan</h3>
+            <p class="process__card-desc">Dibuat dengan takaran yang sama setiap hari</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pesan / Order Form -->
+  <section class="order" id="pesan" aria-labelledby="orderTitle">
+    <div class="container">
+      <div class="order__grid">
+        <div class="order__form-wrapper">
+          <h2 id="orderTitle" class="section__title">Pesan Kopi Senja</h2>
+          <p class="order__subtitle">Isi formulir, periksa pesannya, lalu kirim lewat WhatsApp. Pesanan berlaku setelah kami konfirmasi.</p>
+
+          <form class="order-form" id="orderForm" novalidate>
+            <div class="order-form__summary" aria-live="polite" aria-label="Ringkasan pesanan">
+              <h3 class="order-form__summary-title">Ringkasan pesanan</h3>
+              <div class="summary-item">
+                <span class="summary-item__name">Kopi Senja — Kopi susu gula aren 250 ml</span>
+                <span class="summary-item__price" id="summaryPrice">Rp15.000</span>
+              </div>
+              <div class="summary-item">
+                <span class="summary-item__name">Jumlah botol</span>
+                <span class="summary-item__qty" id="summaryQty">1 × Rp15.000</span>
+              </div>
+              <div class="summary-item summary-item--subtotal">
+                <span class="summary-item__name">Subtotal</span>
+                <span class="summary-item__price" id="summarySubtotal">Rp15.000</span>
+              </div>
+              <div class="summary-item summary-item--shipping">
+                <span class="summary-item__name">Ongkos kirim</span>
+                <span class="summary-item__price" id="summaryShipping">Dikonfirmasi</span>
+              </div>
+            </div>
+
+            <fieldset class="form-group">
+              <legend class="form-group__legend">Data pemesan</legend>
+              <div class="form-row">
+                <label for="nama" class="form-label">Nama pemesan <span class="required" aria-hidden="true">*</span></label>
+                <input type="text" id="nama" name="nama" class="form-input" placeholder="Nama lengkap" required aria-required="true" autocomplete="name">
+              </div>
+              <div class="form-row">
+                <label for="whatsapp" class="form-label">Nomor WhatsApp <span class="required" aria-hidden="true">*</span></label>
+                <input type="tel" id="whatsapp" name="whatsapp" class="form-input" placeholder="08xxxxxxxxxx" required aria-required="true" autocomplete="tel" pattern="08[0-9]{8,11}" inputmode="tel">
+              </div>
+            </fieldset>
+
+            <fieldset class="form-group">
+              <legend class="form-group__legend">Jumlah & Pengiriman</legend>
+              <div class="form-row">
+                <label for="jumlah" class="form-label">Jumlah botol <span class="required" aria-hidden="true">*</span></label>
+                <div class="qty-selector">
+                  <button type="button" class="qty-btn qty-btn--minus" aria-label="Kurangi jumlah" data-action="decrease">
+                    <img src="assets/5_ikon/kurang.svg" alt="" width="16" height="16">
+                  </button>
+                  <input type="number" id="jumlah" name="jumlah" class="qty-input" value="1" min="1" max="100" aria-label="Jumlah botol" readonly>
+                  <button type="button" class="qty-btn qty-btn--plus" aria-label="Tambah jumlah" data-action="increase">
+                    <img src="assets/5_ikon/tambah.svg" alt="" width="16" height="16">
+                  </button>
+                </div>
+              </div>
+              <div class="form-row">
+                <label class="form-label">Cara menerima <span class="required" aria-hidden="true">*</span></label>
+                <div class="radio-group" role="radiogroup" aria-label="Cara menerima pesanan">
+                  <label class="radio-option">
+                    <input type="radio" name="cara_terima" value="ambil" checked>
+                    <span class="radio-option__content">
+                      <span class="radio-option__icon" aria-hidden="true"></span>
+                      <span class="radio-option__text">Ambil langsung</span>
+                    </span>
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="cara_terima" value="antar">
+                    <span class="radio-option__content">
+                      <span class="radio-option__icon" aria-hidden="true"></span>
+                      <span class="radio-option__text">Diantar (area dekat)</span>
+                    </span>
+                  </label>
+                </div>
+              </div>
+              <div class="form-row" id="tanggalRow">
+                              <label for="tanggal" class="form-label"><span id="tanggalLabel">Tanggal produksi</span> <span class="required" aria-hidden="true">*</span></label>
+                              <input type="date" id="tanggal" name="tanggal" class="form-input" required aria-required="true">
+                            </div>
+              <div class="form-row" id="waktuRow">
+                <label for="waktu" class="form-label">Waktu <span class="required" aria-hidden="true">*</span></label>
+                <input type="time" id="waktu" name="waktu" class="form-input" required aria-required="true">
+              </div>
+              <div class="form-row" id="alamatRow" hidden>
+                <label for="alamat" class="form-label">Alamat antar <span class="required" aria-hidden="true">*</span></label>
+                <textarea id="alamat" name="alamat" class="form-input" placeholder="Gedung, kos, atau kantor" rows="2" aria-required="true"></textarea>
+                <p class="form-hint">Area pengiriman: daftar area yang dijangkau</p>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-group">
+              <legend class="form-group__legend">Catatan tambahan</legend>
+              <div class="form-row">
+                <label for="catatan" class="form-label">Catatan (boleh kosong)</label>
+                <textarea id="catatan" name="catatan" class="form-input" placeholder="Contoh: titip di lobi" rows="2"></textarea>
+              </div>
+            </fieldset>
+
+            <div class="form-row form-row--preview">
+              <label for="preview" class="form-label">Pratinjau pesan WhatsApp</label>
+              <textarea id="preview" class="form-input form-input--preview" readonly rows="5" aria-label="Pratinjau pesan WhatsApp yang akan dikirim"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full-width btn--large order-form__submit" id="submitBtn">
+              <span class="btn__text">Kirim pesanan ke WhatsApp</span>
+              <span class="btn__loading" hidden>Mempersiapkan...</span>
+            </button>
+            <p class="form-disclaimer">Dengan mengirim, kamu menyetujui kami menghubungi nomor WhatsApp tersebut untuk konfirmasi pesanan.</p>
+          </form>
+        </div>
+
+        <aside class="order__info" aria-label="Informasi pemesanan dan kontak">
+          <div class="info-card">
+            <h3 class="info-card__title">Pemesanan</h3>
+            <ul class="info-list">
+              <li><strong>WhatsApp:</strong> 0815733381628</li>
+              <li><strong>Jam operasional:</strong> 09.00–20.00</li>
+              <li><strong>Lokasi ambil:</strong> Taman Sari</li>
+            </ul>
+          </div>
+          <div class="info-card">
+            <h3 class="info-card__title">Kopi Senja</h3>
+            <p class="info-card__tagline">Kopi susu gula aren botolan 250 ml untuk teman kuliah dan kerja.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ulasan / Reviews -->
+  <section class="reviews" id="ulasan" aria-labelledby="reviewsTitle">
+    <div class="container">
+      <h2 id="reviewsTitle" class="section__title">Ulasan pembeli</h2>
+      <p class="section__subtitle">Bagaimana rasanya menurutmu? Masukanmu kami pakai untuk memperbaiki resep dan pelayanan.</p>
+
+      <!-- Review Form -->
+      <article class="review-form-card" aria-labelledby="reviewFormTitle">
+        <h3 id="reviewFormTitle" class="review-form__title">Beri penilaian</h3>
+        <form class="review-form" id="reviewForm" novalidate>
+          <fieldset class="rating-group">
+            <legend class="rating-group__legend">Rasa</legend>
+            <div class="rating-input" role="radiogroup" aria-label="Penilaian rasa">
+              <input type="radio" id="rasa-1" name="rasa" value="1" class="rating-input__radio">
+              <label for="rasa-1" class="rating-input__label">Kurang</label>
+              <input type="radio" id="rasa-2" name="rasa" value="2" class="rating-input__radio">
+              <label for="rasa-2" class="rating-input__label">Cukup</label>
+              <input type="radio" id="rasa-3" name="rasa" value="3" class="rating-input__radio">
+              <label for="rasa-3" class="rating-input__label">Enak</label>
+              <input type="radio" id="rasa-4" name="rasa" value="4" class="rating-input__radio">
+              <label for="rasa-4" class="rating-input__label">Enak sekali</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="rating-group">
+            <legend class="rating-group__legend">Tingkat kemanisan</legend>
+            <div class="rating-input" role="radiogroup" aria-label="Penilaian tingkat kemanisan">
+              <input type="radio" id="manis-1" name="manis" value="1" class="rating-input__radio">
+              <label for="manis-1" class="rating-input__label">Kurang manis</label>
+              <input type="radio" id="manis-2" name="manis" value="2" class="rating-input__radio">
+              <label for="manis-2" class="rating-input__label">Pas</label>
+              <input type="radio" id="manis-3" name="manis" value="3" class="rating-input__radio">
+              <label for="manis-3" class="rating-input__label">Terlalu manis</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="rating-group">
+            <legend class="rating-group__legend">Harga (Rp15.000)</legend>
+            <div class="rating-input" role="radiogroup" aria-label="Penilaian harga">
+              <input type="radio" id="harga-1" name="harga" value="1" class="rating-input__radio">
+              <label for="harga-1" class="rating-input__label">Murah</label>
+              <input type="radio" id="harga-2" name="harga" value="2" class="rating-input__radio">
+              <label for="harga-2" class="rating-input__label">Sesuai</label>
+              <input type="radio" id="harga-3" name="harga" value="3" class="rating-input__radio">
+              <label for="harga-3" class="rating-input__label">Mahal</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="rating-group">
+            <legend class="rating-group__legend">Ukuran (250 ml)</legend>
+            <div class="rating-input" role="radiogroup" aria-label="Penilaian ukuran">
+              <input type="radio" id="ukuran-1" name="ukuran" value="1" class="rating-input__radio">
+              <label for="ukuran-1" class="rating-input__label">Terlalu kecil</label>
+              <input type="radio" id="ukuran-2" name="ukuran" value="2" class="rating-input__radio">
+              <label for="ukuran-2" class="rating-input__label">Pas</label>
+              <input type="radio" id="ukuran-3" name="ukuran" value="3" class="rating-input__radio">
+              <label for="ukuran-3" class="rating-input__label">Terlalu besar</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="rating-group">
+            <legend class="rating-group__legend">Biasanya membeli saat</legend>
+            <div class="checkbox-group" role="group" aria-label="Waktu pembelian">
+              <label class="checkbox-option">
+                <input type="checkbox" name="waktu_beli" value="jeda_kuliah" class="checkbox-option__input">
+                <span class="checkbox-option__text">Jeda kuliah</span>
+              </label>
+              <label class="checkbox-option">
+                <input type="checkbox" name="waktu_beli" value="sebelum_kerja" class="checkbox-option__input">
+                <span class="checkbox-option__text">Sebelum bekerja</span>
+              </label>
+              <label class="checkbox-option">
+                <input type="checkbox" name="waktu_beli" value="lainnya" class="checkbox-option__input">
+                <span class="checkbox-option__text">Lainnya</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="rating-group">
+            <legend class="rating-group__legend">Kemudahan memesan</legend>
+            <div class="rating-input" role="radiogroup" aria-label="Penilaian kemudahan memesan">
+              <input type="radio" id="mudah-1" name="mudah" value="1" class="rating-input__radio">
+              <label for="mudah-1" class="rating-input__label">Sulit</label>
+              <input type="radio" id="mudah-2" name="mudah" value="2" class="rating-input__radio">
+              <label for="mudah-2" class="rating-input__label">Biasa</label>
+              <input type="radio" id="mudah-3" name="mudah" value="3" class="rating-input__radio">
+              <label for="mudah-3" class="rating-input__label">Mudah</label>
+            </div>
+          </fieldset>
+
+          <div class="form-row">
+            <label for="cerita" class="form-label">Cerita atau saran</label>
+            <textarea id="cerita" name="cerita" class="form-input" placeholder="Tulis di sini..." rows="3"></textarea>
+          </div>
+
+          <div class="form-row form-row--consent">
+            <label class="checkbox-option checkbox-option--consent">
+              <input type="checkbox" name="izin_tampil" id="izinTampil" class="checkbox-option__input" required>
+              <span class="checkbox-option__text">Saya mengizinkan ulasan ini ditampilkan di website.</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full-width">
+            <img src="assets/6_tombol/kirim-masukan.svg" alt="" class="btn__icon" width="20" height="20">
+            Kirim masukan
+          </button>
+        </form>
+      </article>
+
+      <!-- Reviews List -->
+      <div class="reviews-list" aria-label="Daftar ulasan pembeli">
+        <h3 class="reviews-list__title">Ulasan pembeli</h3>
+        <div class="reviews__empty" id="reviewsEmpty">
+          <img src="assets/4_ilustrasi/ulasan-kosong.svg" alt="" class="reviews__empty-img">
+          <p>Belum ada ulasan</p>
+          <p class="reviews__empty-hint">Ulasan asli akan tampil di sini setelah pembeli memberi izin.</p>
+        </div>
+        <ul class="reviews__items" id="reviewsList" aria-live="polite"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__bg" aria-hidden="true">
+      <img src="assets/3_background/elemen-ombak-senja.svg" alt="" class="footer__bg-img">
+    </div>
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="assets/1_logo/logo-lengkap_untuk-latar-gelap.svg" alt="Kopi Senja" class="footer__logo" width="160" height="40">
+          <p class="footer__tagline">Kopi susu gula aren botolan 250 ml untuk teman kuliah dan kerja.</p>
+        </div>
+        <nav class="footer__nav" aria-label="Navigasi footer">
+          <h3 class="footer__heading">Navigasi</h3>
+          <ul class="footer__links">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#produk">Produk</a></li>
+            <li><a href="#pesan">Pesan</a></li>
+            <li><a href="#ulasan">Ulasan</a></li>
+          </ul>
+        </nav>
+        <div class="footer__contact">
+          <h3 class="footer__heading">Ikuti kami</h3>
+          <ul class="footer__social">
+            <li><a href="https://wa.me/62815733381628" target="_blank" rel="noopener" aria-label="WhatsApp Kopi Senja">WhatsApp nomor</a></li>
+          </ul>
+          <p class="footer__info">Jam operasional: 09.00–20.00<br>Lokasi ambil: Taman Sari</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2025 Kopi Senja. Dibuat dengan ☕ untuk teman-teman kuliah dan kerja.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+Nila: #2B2155
+Jingga: #FF8F3F
+Merah langit: #F6A7A1
+Ungu: #6A4C93
+Mawar senja: #B8648F
+Gula aren: #8A431C
+Susu: #E7C9A5
+Karamel: #B98055
+Kopi: #2C160D
+Kopi botol: #3A1D10
+Kabut: #F6F3FA
+Putih: #FFFFFF

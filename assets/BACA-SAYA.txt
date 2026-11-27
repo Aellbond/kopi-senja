@@ -1,0 +1,17 @@
+ASET DESAIN KOPI SENJA
+
+SVG  : vektor, bisa diperbesar dan diubah warnanya (Figma, Illustrator, Inkscape, Canva).
+PNG  : siap tempel; bagian di luar gambar transparan.
+
+1_logo        ikon matahari dan logo lengkap
+2_botol       botol (latar gelap / terang), tanpa label, dan label saja
+3_background  latar hero desktop dan ponsel, latar produk, matahari, ombak, latar polos
+4_ilustrasi   bahan, alat, proses, ulasan kosong
+5_ikon        ikon antarmuka
+6_tombol      tombol dan lencana harga
+7_huruf       Bricolage Grotesque (judul) dan Plus Jakarta Sans (teks), subset Latin, beserta lisensi
+8_warna       palet dan kode warna
+
+Catatan:
+- Botol dan semua gambar adalah ilustrasi, bukan foto produk. Ganti ilustrasi proses dengan foto asli saat sudah ada.
+- Logo WhatsApp, Instagram, dan TikTok tidak disertakan; unduh dari halaman resmi merek masing-masing.
