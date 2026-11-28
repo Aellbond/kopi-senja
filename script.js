@@ -10,7 +10,7 @@
   // Configuration
   // ========================================
   const CONFIG = {
-    whatsappNumber: '62815733381628', // Ganti dengan nomor WhatsApp asli (format: 628xxxxxxxxxx)
+    whatsappNumber: '6281573381628', // Ganti dengan nomor WhatsApp asli (format: 628xxxxxxxxxx)
     productName: 'Kopi Senja — Kopi susu gula aren 250 ml',
     pricePerBottle: 15000,
     maxBottles: 100,
